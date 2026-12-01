@@ -1,0 +1,140 @@
+<div class="developers">
+  <h3 id="teamTitle">LOYIHA MUALLIFLARI</h3>
+  <div class="developer-list">
+    <div class="developer">01 <span>Ulug'bek Ro'ziboev</span></div>
+    <div class="developer">02 <span>Yusupov Muzaffar</span></div>
+    <div class="developer">03 <span>Keldiyorova Gulnigor</span></div>
+    <div class="developer">04 <span>Samadova shag'zoda</span></div>
+  </div>
+</div>
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOG‘LOM HAYOT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <div class="brand-icon">🌿</div>
+        <div>
+          <h1>SOG‘LOM HAYOT</h1>
+          <p id="subtitle">Bilimingizni sinab ko‘ring!</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="langBtn" class="small-btn">🇷🇺 Русский</button>
+        <button id="soundBtn" class="small-btn">🔊</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="homeScreen" class="screen">
+        <div class="hero">
+          <span class="hero-tag" id="heroTag">BILIM • SALOMATLIK • HAYOT</span>
+          <h2 id="welcomeTitle">Sog‘lom hayot sari bir qadam!</h2>
+          <p id="welcomeText">Mavzuni tanlang va bilimingizni sinab ko‘ring.</p>
+        </div>
+
+        <div class="section-heading">
+          <h2 id="chooseTitle">Mavzuni tanlang</h2>
+          <span id="totalQuestions">100 ta savol</span>
+        </div>
+
+        <div class="topics">
+          <button class="topic-card food" data-topic="0">
+            <span class="topic-icon">🥗</span>
+            <span class="topic-number">01 / 25</span>
+            <strong class="topic-name" data-uz="Sog‘lom ovqatlanish" data-ru="Здоровое питание">Sog‘lom ovqatlanish</strong>
+            <span class="topic-desc" data-uz="Oziq-ovqat va foydali mahsulotlar" data-ru="Питание и полезные продукты">Oziq-ovqat va foydali mahsulotlar</span>
+            <span class="topic-arrow">→</span>
+          </button>
+          <button class="topic-card sport" data-topic="1">
+            <span class="topic-icon">🏃</span>
+            <span class="topic-number">02 / 25</span>
+            <strong class="topic-name" data-uz="Jismoniy faollik" data-ru="Физическая активность">Jismoniy faollik</strong>
+            <span class="topic-desc" data-uz="Sport va kundalik harakat" data-ru="Спорт и ежедневная активность">Sport va kundalik harakat</span>
+            <span class="topic-arrow">→</span>
+          </button>
+          <button class="topic-card habits" data-topic="2">
+            <span class="topic-icon">🌙</span>
+            <span class="topic-number">03 / 25</span>
+            <strong class="topic-name" data-uz="Sog‘lom odatlar" data-ru="Здоровые привычки">Sog‘lom odatlar</strong>
+            <span class="topic-desc" data-uz="Uyqu, gigiyena va kundalik tartib" data-ru="Сон, гигиена и распорядок дня">Uyqu, gigiyena va kundalik tartib</span>
+            <span class="topic-arrow">→</span>
+          </button>
+          <button class="topic-card doctor" data-topic="3">
+            <span class="topic-icon">🩺</span>
+            <span class="topic-number">04 / 25</span>
+            <strong class="topic-name" data-uz="Mutaxassislar tavsiyasi" data-ru="Советы специалистов">Mutaxassislar tavsiyasi</strong>
+            <span class="topic-desc" data-uz="Salomatlik haqidagi bilimlar" data-ru="Знания о здоровье">Salomatlik haqidagi bilimlar</span>
+            <span class="topic-arrow">→</span>
+          </button>
+        </div>
+
+        <div class="home-stats">
+          <div><strong>100</strong><span id="statQuestions">Savol</span></div>
+          <div><strong>4</strong><span id="statTopics">Mavzu</span></div>
+          <div><strong>2</strong><span id="statLanguages">Til</span></div>
+        </div>
+      </section>
+
+      <section id="quizScreen" class="screen hidden">
+        <div class="quiz-top">
+          <button id="backBtn" class="back-btn">← <span id="backText">Mavzular</span></button>
+          <span id="topicBadge" class="topic-badge">🥗 Sog‘lom ovqatlanish</span>
+        </div>
+
+        <div class="quiz-stats">
+          <div class="stat-box"><span id="questionLabel">SAVOL</span><strong id="questionCount">1/25</strong></div>
+          <div class="stat-box"><span id="scoreLabel">BALL</span><strong id="score">0</strong></div>
+          <div class="stat-box timer-box"><span id="timeLabel">VAQT</span><strong id="timer">20</strong></div>
+        </div>
+
+        <div class="progress-track"><div id="progressBar"></div></div>
+
+        <div class="question-card">
+          <div class="question-topline">
+            <span id="questionCategory">BILIMLAR SINOVI</span>
+            <span>✦</span>
+          </div>
+          <h2 id="questionText">Savol shu yerda ko‘rinadi</h2>
+          <div id="answers" class="answers"></div>
+          <div id="feedback" class="feedback hidden"></div>
+          <button id="nextBtn" class="next-btn hidden">Keyingi savol →</button>
+        </div>
+        <p class="quiz-tip" id="quizTip">To‘g‘ri javob uchun 10 ball!</p>
+      </section>
+
+      <section id="resultScreen" class="screen hidden">
+        <div class="result-card">
+          <div class="result-icon" id="resultIcon">🏆</div>
+          <p class="result-kicker" id="resultKicker">TEST YAKUNLANDI</p>
+          <h2 id="resultTitle">Ajoyib natija!</h2>
+          <p id="resultDescription">Siz testni yakunladingiz.</p>
+          <div class="final-score"><strong id="finalScore">0</strong><span id="outOf">/ 250 ball</span></div>
+          <div class="result-grid">
+            <div><strong id="correctCount">0</strong><span id="correctLabel">To‘g‘ri javob</span></div>
+            <div><strong id="wrongCount">0</strong><span id="wrongLabel">Xato javob</span></div>
+            <div><strong id="bestScore">0</strong><span id="recordLabel">Rekord</span></div>
+          </div>
+          <div class="result-actions">
+            <button id="retryBtn" class="primary-btn">🔄 <span id="retryText">Qayta o‘ynash</span></button>
+            <button id="homeBtn" class="secondary-btn">⌂ <span id="homeText">Bosh sahifa</span></button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>🌱 SOG‘LOM HAYOT</span>
+      <span id="footerText">Sog‘lom hayot — baxtli kelajak!</span>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
